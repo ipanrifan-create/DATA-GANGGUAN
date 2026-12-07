@@ -1,6 +1,44 @@
 {
     "gangguanTransactions": [
         {
+            "id": 1144,
+            "nomor_lh05": "1110/ND KAL 2/LH05/2026",
+            "tanggal_laporan": "2026-12-07T09:47",
+            "jenis_gangguan": "MEKANIK",
+            "lokasi_gangguan": "MARABATUAN",
+            "user_laporan": "Sri ekonanto",
+            "status": "Open",
+            "catatan_tindakan": "Dipantau oprator",
+            "rencana_perbaikan": "Permintaan material",
+            "ttd_teknisi": "data:image/png;base64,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",
+            "ttd_supervisor": "",
+            "created_at": "2026-12-07 09:57:54",
+            "updated_at": "2026-12-07 09:57:54",
+            "komponen_rusak": "Injector",
+            "gejala": "Knalpot keluar api",
+            "uraian_kejadian": "Knalpot keluar api",
+            "analisa_penyebab": "Injector ada yang rusak",
+            "kesimpulan": "Keluar api dari knalpot kesimpulan injector ada yg rusak",
+            "beban_puncak": 180,
+            "daya_mampu": 451,
+            "pemadaman": "NORMAL",
+            "kelompok_spd": "MEKANIK",
+            "materials": [
+                {
+                    "id": 3559,
+                    "partNumber": "DLLA147P1229",
+                    "material": "NOZZLE ELEMENT / NOZZLE INJECTOR",
+                    "mesin": "BF6M 1013 EC",
+                    "jumlah": 6,
+                    "status": "N/A",
+                    "snMesin": "11953981",
+                    "unitULD": "MARABATUAN",
+                    "lokasiTujuan": "MARABATUAN",
+                    "jenisBarang": "MATERIAL HANDAL"
+                }
+            ]
+        },
+        {
             "id": 1143,
             "nomor_lh05": "1109/ND KAL 2/LH05/2026",
             "tanggal_laporan": "2026-12-04T08:15",
