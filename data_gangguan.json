@@ -1,6 +1,56 @@
 {
     "gangguanTransactions": [
         {
+            "id": 1169,
+            "nomor_lh05": "1135/ND KAL 2/LH05/2026",
+            "tanggal_laporan": "2026-12-20T01:49",
+            "jenis_gangguan": "MEKANIK",
+            "lokasi_gangguan": "KERASIAN",
+            "user_laporan": "DARMIN",
+            "status": "Open",
+            "catatan_tindakan": "Saat barang sdh ada",
+            "rencana_perbaikan": "nanti klo sdh sampai di lokasi",
+            "ttd_teknisi": "data:image/png;base64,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",
+            "ttd_supervisor": "",
+            "created_at": "2026-12-20 01:59:22",
+            "updated_at": "2026-12-20 01:59:22",
+            "komponen_rusak": "Radiator",
+            "gejala": "Bocor",
+            "uraian_kejadian": "saat pengoperasian",
+            "analisa_penyebab": "Keropos",
+            "kesimpulan": "di ganti baru",
+            "beban_puncak": 70,
+            "daya_mampu": 80,
+            "pemadaman": "SIAGA",
+            "kelompok_spd": "MEKANIK",
+            "materials": [
+                {
+                    "id": 3585,
+                    "partNumber": "RADIATOR",
+                    "material": "RADIATOR",
+                    "mesin": "BF6M 1013 EC",
+                    "jumlah": 1,
+                    "status": "N/A",
+                    "snMesin": "11956636",
+                    "unitULD": "KERASIAN",
+                    "lokasiTujuan": "KERASIAN",
+                    "jenisBarang": "MATERIAL HANDAL"
+                },
+                {
+                    "id": 3586,
+                    "partNumber": "RADIATOR",
+                    "material": "RADIATOR",
+                    "mesin": "BF6M 1013 EC",
+                    "jumlah": 1,
+                    "status": "N/A",
+                    "snMesin": "11956636",
+                    "unitULD": "KERASIAN",
+                    "lokasiTujuan": "KERASIAN",
+                    "jenisBarang": "MATERIAL HANDAL"
+                }
+            ]
+        },
+        {
             "id": 1168,
             "nomor_lh05": "1134/ND KAL 2/LH05/2026",
             "tanggal_laporan": "2026-12-19T16:00",
